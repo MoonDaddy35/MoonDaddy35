@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there 👋 My name is Jeremiah Moon. I am an ambitious student in the Hiram Academy of Computer Science. I am interested in games, anime, music and sports, my favorite sport is Football and my favorite anime is Naruto.
 
 <!--
 **MoonDaddy35/MoonDaddy35** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
